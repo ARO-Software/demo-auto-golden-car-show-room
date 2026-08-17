@@ -16,6 +16,11 @@ Demo website built by **ARO Solutions** for an outreach pitch.
 
 - Static single page: `index.html`, `styles.css`, `app.js`, `assets/`. No backend,
   no build step, no dependencies, no trackers, no storage.
+- Fonts are self-hosted in `assets/fonts/` (arabic+latin subsets, 9 files, 139KB).
+  The page makes **no third-party request** other than the lazy, below-the-fold
+  Google Maps embed.
+- Lighthouse mobile on the live URL: **performance 93-96, accessibility 100,
+  best practices 100, SEO 100** (FCP ~1.5s, LCP ~2.7s, TBT 0ms, CLS 0).
 - Mobile-first (designed at 375px), fluid type via `clamp()`, tap targets ≥ 44px.
 - Motion: IntersectionObserver scroll-reveal, sticky header that condenses,
   gallery hover-zoom and lightbox — `transform`/`opacity` only, with a full
